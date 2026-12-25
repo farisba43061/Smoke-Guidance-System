@@ -224,7 +224,7 @@ The system provides supplementary guidance, not a replacement for existing fire 
 
 ## Arduino code
 
-The Arduino sketch is located in [Arduino/SmokeGuidanceSystem/SmokeGuidanceSystem.ino](Arduino/SmokeGuidanceSystem/SmokeGuidanceSystem.ino).
+The Arduino sketch is located in [Arduino code](SmokeGuidanceSystem.ino).
 
 ### Getting started
 

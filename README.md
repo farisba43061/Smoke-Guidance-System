@@ -4,13 +4,17 @@
 
 Smoke Guidance System (SGS) uses smoke detection, a warning sound and laser light to show an exit direction when visibility is reduced by smoke. The prototype combines Arduino electronics, optics and 3D-printed parts in a small building model.
 
-## Demonstration video
+## Demonstration 
 
-**Project demonstration:** Video coming soon.
+<img width="900" height="1600" alt="pic" src="https://github.com/user-attachments/assets/795f49ef-ef38-4078-b392-3f0bb9bad115" />
 
-<!-- Replace the line above with [Watch the demonstration](YOUR_VIDEO_URL).
-     Alternatively, upload the MP4 to media/SGS_Demo.mp4 and use
-     [Watch the demonstration](media/SGS_Demo.mp4). -->
+
+https://github.com/user-attachments/assets/faaa54de-4c6b-46f0-b308-d73ec596afed
+
+
+
+https://github.com/user-attachments/assets/12f82c8d-76c4-4339-8421-e86b29b79041
+
 
 ## The problem
 

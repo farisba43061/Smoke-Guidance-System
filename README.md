@@ -275,3 +275,9 @@ The following results were reported during testing of the prototype.
 | Reset | Buzzer and lasers turned off automatically |
 | Power restart | System worked again without problems |
 
+## Author
+
+**Faris Bahussain**  
+Mechanical Engineering Student  
+King Abdulaziz University
+
